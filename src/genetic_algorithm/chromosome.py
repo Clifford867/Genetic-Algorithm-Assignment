@@ -6,19 +6,17 @@ MAXIMUM = 3
 
 def generate_random_bit_string(config: GAConfig) -> str:
     """
-    Creates a random chromosome using the configuration passed to it
+    Creates a random chromosome using the configuration passed to it.
     Output:
         str: binary number stored in string
     """
-    seed = config.seed
     bits = config.bit_length
-    if seed != None:
-        random.seed(seed)
     bit_string = ""
+
     for i in range(bits):
-        # generates a random integer between 0 and 1 (inclusive)
-        # appends it to the string
+        # Generate a random integer between 0 and 1
         bit_string += str(random.randint(0, 1))
+
     return bit_string
 
 

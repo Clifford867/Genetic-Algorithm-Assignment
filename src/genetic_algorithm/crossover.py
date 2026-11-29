@@ -2,7 +2,7 @@ import random
 import copy
 from .config import GAConfig
 
-def crossover(parent1: str, parent2: str, config: GAConfig) -> tuple(str):
+def crossover(parent1: str, parent2: str, config: GAConfig) -> tuple[str, str]:
     """
     Performs the crossover operation on two binary string chromosomes.
     You should create a probability. If you the predefined threshold in the configuration variable,
@@ -17,4 +17,18 @@ def crossover(parent1: str, parent2: str, config: GAConfig) -> tuple(str):
         parent2: str, second string of binary
         config: GAConfig, configuration for the run
     """
-    pass
+    
+    # Determine whether crossover should occur
+    if random.random() < config.crossover_rate:
+
+        # Randomly select a crossover point
+        point = random.randint(1, len(parent1) - 1)
+
+        # Exchange chromosome segments
+        child1 = parent1[:point] + parent2[point:]
+        child2 = parent2[:point] + parent1[point:]
+
+        return child1, child2
+
+    # Return original parents if crossover does not occur
+    return parent1, parent2

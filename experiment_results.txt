@@ -1,0 +1,216 @@
+Experiment 1/36
+Population: 6, Generations: 50, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 1.1985
+Final Best Fitness: 1.1985
+Final Average Fitness: 1.1985
+------------------------------------------------------------
+Experiment 2/36
+Population: 6, Generations: 50, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 0.5173
+Final Best Fitness: 0.5173
+Final Average Fitness: 0.5173
+------------------------------------------------------------
+Experiment 3/36
+Population: 6, Generations: 50, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 0.7929
+Final Best Fitness: 0.7929
+Final Average Fitness: 0.7929
+------------------------------------------------------------
+Experiment 4/36
+Population: 6, Generations: 50, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 0.4301
+Final Best Fitness: 0.4301
+Final Average Fitness: 0.4301
+------------------------------------------------------------
+Experiment 5/36
+Population: 6, Generations: 50, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 6/36
+Population: 6, Generations: 50, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.2900
+Final Best Fitness: 1.2900
+Final Average Fitness: 1.2900
+------------------------------------------------------------
+Experiment 7/36
+Population: 6, Generations: 100, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 0.0028
+Final Best Fitness: 0.0028
+Final Average Fitness: 0.0028
+------------------------------------------------------------
+Experiment 8/36
+Population: 6, Generations: 100, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 0.8336
+Final Best Fitness: 0.8336
+Final Average Fitness: 0.8336
+------------------------------------------------------------
+Experiment 9/36
+Population: 6, Generations: 100, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 0.1936
+Final Best Fitness: 0.1936
+Final Average Fitness: 0.1936
+------------------------------------------------------------
+Experiment 10/36
+Population: 6, Generations: 100, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 1.1985
+Final Best Fitness: 1.1985
+Final Average Fitness: 1.1985
+------------------------------------------------------------
+Experiment 11/36
+Population: 6, Generations: 100, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 0.6859
+Final Best Fitness: 0.6859
+Final Average Fitness: 0.6859
+------------------------------------------------------------
+Experiment 12/36
+Population: 6, Generations: 100, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.3362
+Final Best Fitness: 1.3362
+Final Average Fitness: 1.3362
+------------------------------------------------------------
+Experiment 13/36
+Population: 20, Generations: 50, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 14/36
+Population: 20, Generations: 50, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 1.3362
+Final Best Fitness: 1.3362
+Final Average Fitness: 1.3362
+------------------------------------------------------------
+Experiment 15/36
+Population: 20, Generations: 50, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 1.1985
+Final Best Fitness: 1.1985
+Final Average Fitness: 1.1985
+------------------------------------------------------------
+Experiment 16/36
+Population: 20, Generations: 50, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 1.1985
+Final Best Fitness: 1.1985
+Final Average Fitness: 1.1985
+------------------------------------------------------------
+Experiment 17/36
+Population: 20, Generations: 50, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 1.6037
+Final Best Fitness: 1.6037
+Final Average Fitness: 1.6037
+------------------------------------------------------------
+Experiment 18/36
+Population: 20, Generations: 50, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 19/36
+Population: 20, Generations: 100, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 1.1985
+Final Best Fitness: 1.1985
+Final Average Fitness: 1.1985
+------------------------------------------------------------
+Experiment 20/36
+Population: 20, Generations: 100, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 1.6037
+Final Best Fitness: 1.6037
+Final Average Fitness: 1.6037
+------------------------------------------------------------
+Experiment 21/36
+Population: 20, Generations: 100, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 1.3362
+Final Best Fitness: 1.3362
+Final Average Fitness: 1.3362
+------------------------------------------------------------
+Experiment 22/36
+Population: 20, Generations: 100, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 1.6037
+Final Best Fitness: 1.6037
+Final Average Fitness: 1.6037
+------------------------------------------------------------
+Experiment 23/36
+Population: 20, Generations: 100, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 1.3362
+Final Best Fitness: 1.1118
+Final Average Fitness: 1.1118
+------------------------------------------------------------
+Experiment 24/36
+Population: 20, Generations: 100, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 25/36
+Population: 60, Generations: 50, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 26/36
+Population: 60, Generations: 50, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 27/36
+Population: 60, Generations: 50, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6223
+------------------------------------------------------------
+Experiment 28/36
+Population: 60, Generations: 50, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 29/36
+Population: 60, Generations: 50, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 30/36
+Population: 60, Generations: 50, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 31/36
+Population: 60, Generations: 100, Crossover: 0.3, Mutation: 0.001
+Highest Fitness: 1.6037
+Final Best Fitness: 1.6037
+Final Average Fitness: 1.6037
+------------------------------------------------------------
+Experiment 32/36
+Population: 60, Generations: 100, Crossover: 0.3, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6010
+------------------------------------------------------------
+Experiment 33/36
+Population: 60, Generations: 100, Crossover: 0.6, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 34/36
+Population: 60, Generations: 100, Crossover: 0.6, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6037
+Final Average Fitness: 1.5773
+------------------------------------------------------------
+Experiment 35/36
+Population: 60, Generations: 100, Crossover: 0.9, Mutation: 0.001
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------
+Experiment 36/36
+Population: 60, Generations: 100, Crossover: 0.9, Mutation: 0.01
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6279
+------------------------------------------------------------

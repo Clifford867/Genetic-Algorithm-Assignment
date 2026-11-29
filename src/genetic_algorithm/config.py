@@ -8,3 +8,4 @@ class GAConfig:
     crossover_rate: float = 0.9
     mutation_rate: float = 0.01
     seed: int | None = None
+    selection_method: str = "roulette"

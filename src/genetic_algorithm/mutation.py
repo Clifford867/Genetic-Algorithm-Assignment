@@ -12,4 +12,24 @@ def mutation(chromosome: str, config: GAConfig) -> str:
         chromosome: str, chromosome to potentially perform mutation on
         config: GAConfig, configuration for the run
     """
-    pass
+    
+    # Determine whether mutation should occur
+    if random.random() < config.mutation_rate:
+
+        # Convert the chromosome into a list
+        mutated = list(chromosome)
+
+        # Randomly select a bit position
+        point = random.randint(0, len(chromosome) - 1)
+
+        # Flip the selected bit
+        if mutated[point] == "0":
+            mutated[point] = "1"
+        else:
+            mutated[point] = "0"
+
+        # Convert the list back into a string
+        return "".join(mutated)
+
+    # Return original chromosome if mutation does not occur
+    return chromosome

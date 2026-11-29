@@ -1,0 +1,14 @@
+Selection Method: roulette
+Initial Best Fitness: 1.2900
+Initial Average Fitness: 0.0536
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6051
+------------------------------------------------------------
+Selection Method: rank
+Initial Best Fitness: 1.2900
+Initial Average Fitness: 0.0536
+Highest Fitness: 1.6279
+Final Best Fitness: 1.6279
+Final Average Fitness: 1.6051
+------------------------------------------------------------
